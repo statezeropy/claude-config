@@ -21,11 +21,11 @@ Collaboration slows when the receiver has to reconstruct what was decided from w
 
 A request for information is written for the person who has to look the answer up.
 
-- Fix sender and receiver first. The subject and opening name who is asking. The piece stands alone and does not lean on a thread the receiver may not connect it to. Our reasons for asking are left out unless the answer depends on them.
-- Do not forward source questions as received. Regroup them so each item is one fact with one answer. When a question covers things the receiver would check in different places (files and results, logs and backups), split them.
-- Name the object exactly: which product, endpoint, account or period.
-- Presuppose nothing learned elsewhere. Ask for the value, not for confirmation of a figure from another context.
-- State the request once, in the opening line. Items are noun phrases (`보관 기간과 자동 삭제 여부`), not sentences, so no ending repeats down the list.
+- Fix who is asking whom before writing. The piece stands alone, and our reasons for asking appear only when the answer depends on them.
+- Shape the questions to the receiver's work, not to how they reached us. Each item asks for one fact with one answer, and what the receiver would check separately is asked separately.
+- Name what is being asked about precisely enough that the receiver cannot answer about something else.
+- Ask for the value itself. Nothing learned elsewhere is presupposed or offered for confirmation.
+- State the request once. The items carry only what is asked, as noun phrases.
 
 ## The author's ledger
 
