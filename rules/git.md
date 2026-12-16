@@ -15,6 +15,10 @@ Applies in every repository. The release and hotfix steps are in the `git-workfl
 - Creating the PR ends the AI's part by default, and the user merges. A project's `CLAUDE.md`
   may assign merging differently (for example, the AI runs the merge when the user says to);
   where it does, follow the project's rule and its merge command.
+- A branch whose PR is merged or closed is deleted on the remote, and locally unless another
+  worktree has it checked out. Long-lived branches the project keeps permanently are not
+  deleted. Where the host can delete merged head branches itself, that setting is on; a
+  closed, unmerged PR's branch is still deleted by hand.
 - Do not add reviewers in a solo repository.
 - `CHANGELOG.md` is the single source of release notes. An entry states the impact of a
   change, not its commit title.
